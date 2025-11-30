@@ -20,3 +20,56 @@ html {
 body {
   margin-bottom: 60px;
 }
+
+/* Genel tablo stili */
+.sti-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+}
+
+    .sti-table th, .sti-table td {
+        border: 1px solid #ccc;
+        padding: 8px 12px;
+        text-align: center;
+    }
+
+    .sti-table th {
+        background-color: #007acc;
+        color: white;
+        font-weight: bold;
+    }
+
+    .sti-table tr:nth-child(even) {
+        background-color: #f2f2f2;
+    }
+
+/* Search kutularý */
+.search-container {
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.search-input, .date-input {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.btn-search {
+    padding: 6px 14px;
+    background-color: #007acc;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+    .btn-search:hover {
+        background-color: #005fa3;
+    }

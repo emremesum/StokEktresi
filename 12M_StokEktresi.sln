@@ -5,6 +5,8 @@ VisualStudioVersion = 17.12.35707.178 d17.12
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "12M_StokEktresi", "12M_StokEktresi\12M_StokEktresi.csproj", "{4108A0C1-FE56-4A43-9A19-49CD04C0503C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "12MStokEktresi.DataAccess", "12MStokEktresi.DataAccess\12MStokEktresi.DataAccess.csproj", "{51F05110-D407-40D3-ABAE-6475BAC755D9}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{4108A0C1-FE56-4A43-9A19-49CD04C0503C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4108A0C1-FE56-4A43-9A19-49CD04C0503C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4108A0C1-FE56-4A43-9A19-49CD04C0503C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51F05110-D407-40D3-ABAE-6475BAC755D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51F05110-D407-40D3-ABAE-6475BAC755D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51F05110-D407-40D3-ABAE-6475BAC755D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51F05110-D407-40D3-ABAE-6475BAC755D9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

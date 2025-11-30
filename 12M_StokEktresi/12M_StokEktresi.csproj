@@ -7,4 +7,8 @@
     <RootNamespace>_12M_StokEktresi</RootNamespace>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\12MStokEktresi.DataAccess\12MStokEktresi.DataAccess.csproj" />
+  </ItemGroup>
+
 </Project>

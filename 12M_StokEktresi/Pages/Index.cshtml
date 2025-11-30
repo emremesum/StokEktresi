@@ -1,10 +1,57 @@
 ﻿@page
-@model IndexModel
-@{
-    ViewData["Title"] = "Home page";
-}
+@model _12M_StokEktresi.Pages.IndexModel
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+<h2>Stok Ekstresi</h2>
+
+<form method="post">
+    <div class="mb-2">
+        <label>Mal Kodu</label>
+        <input asp-for="Input.MalKodu" class="form-control" />
+        <span asp-validation-for="Input.MalKodu" class="text-danger"></span>
+    </div>
+
+    <div class="mb-2">
+        <label>Başlangıç Tarihi</label>
+        <input asp-for="Input.BaslangicTarihi" type="date" class="form-control" />
+    </div>
+
+    <div class="mb-2">
+        <label>Bitiş Tarihi</label>
+        <input asp-for="Input.BitisTarihi" type="date" class="form-control" />
+    </div>
+
+    <button class="btn btn-primary mt-3">Listele</button>
+</form>
+
+@if (Model.Input.Sonuclar != null && Model.Input.Sonuclar.Any())
+{
+    <h4 class="mt-4">Sonuçlar</h4>
+
+    <table class="table table-bordered table-sm">
+        <thead>
+            <tr>
+                <th>Sıra No</th>
+                <th>İşlem Türü</th>
+                <th>Evrak No</th>
+                <th>Tarih</th>
+                <th>Giriş</th>
+                <th>Çıkış</th>
+                <th>Stok</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var x in Model.Input.Sonuclar)
+            {
+                <tr>
+                    <td>@x.SiraNo</td>
+                    <td>@x.IslemTur</td>
+                    <td>@x.EvrakNo</td>
+                    <td>@x.Tarih</td>
+                    <td>@x.GirisMiktar</td>
+                    <td>@x.CikisMiktar</td>
+                    <td>@x.Stok</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

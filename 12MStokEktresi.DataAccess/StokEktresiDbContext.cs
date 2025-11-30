@@ -12,8 +12,6 @@ namespace _12MStokEktresi.DataAccess
         
         }
       
-
-
         public DbSet<StokEktresiRow> Sti { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
